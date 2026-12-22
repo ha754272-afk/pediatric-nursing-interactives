@@ -15,6 +15,11 @@
   a.btn { display: inline-block; background: #ffd166; color: #0b1e3a; font-weight: 700; text-decoration: none; padding: 10px 18px; border-radius: 10px; margin: 4px 8px 4px 0; }
   a.btn.ghost { background: transparent; color: #ffd166; border: 2px solid #ffd166; }
   .note { color: #b9c8e2; font-size: 14px; line-height: 1.6; }
+  .tools { list-style: none; padding: 0; margin: 0 0 6px; }
+  .tools li { margin: 0 0 12px; line-height: 1.55; font-size: 15px; }
+  .tools b { color: #ffd166; }
+  .tools .ar { color: #b9c8e2; font-size: 13px; }
+  .tag { display: inline-block; font-size: 12px; font-weight: 700; color: #0b1e3a; background: #ffd166; border-radius: 6px; padding: 2px 8px; margin-left: 6px; vertical-align: middle; }
   footer { color: #7e93b5; font-size: 13px; margin-top: 30px; }
 </style>
 </head>
@@ -48,6 +53,21 @@
     <h2>Quiz app — all three lectures</h2>
     <p class="ar">تطبيق الكويز — المحاضرات التلاتة: 135 سؤال و84 بطاقة</p>
     <a class="btn" href="https://sites.google.com/view/pediatric-nursing-exam-revisio/">Open the quiz app</a>
+  </div>
+
+  <div class="card">
+    <h2>New tools — added 22 Dec 2026 <span class="tag">NEW</span></h2>
+    <p class="ar">أدوات جديدة — اتضافت 22 ديسمبر 2026</p>
+    <ul class="tools">
+      <li><b>Anki decks (spaced repetition)</b> — the same flashcards, but Anki brings back the cards you miss at the right time. <span class="ar">بطاقات Anki — نفس البطاقات بس بنظام التكرار المتباعد. الملفات بتتبعت في الشات.</span></li>
+      <li><b>Free GPU notebook (Google Colab)</b> — transcribes audio and runs heavy jobs on a free Tesla T4. <span class="ar">نوتبوك GPU مجاني — بيفرّغ الصوت وبيشغّل الشغل التقيل على كارت T4.</span><br>
+        <a class="btn" href="https://colab.research.google.com/drive/1KFp-MTeKzezajCTE8r_dzKyvo_o69Pfn">Open the GPU notebook</a>
+        <a class="btn ghost" href="https://drive.google.com/file/d/1WYVvPJba4p3qhqvsYUGAx2CTYIXFuYhV/view?usp=drivesdk">GPU trial result (60 s in 6.2 s)</a>
+      </li>
+      <li><b>Lecture-number auditor</b> — checks every number in a summary PDF against the lecture itself, automatically. <span class="ar">مدقّق الأرقام — بيراجع كل رقم في الملخص أوتوماتيك.</span></li>
+      <li><b>Recitation review (Whisper)</b> — send a voice-note recitation in chat and get it transcribed and checked against the checklist, word by word. <span class="ar">مراجعة التسميع — ابعت فويس نوت وهيتفرّغ ويتراجع كلمة بكلمة.</span></li>
+    </ul>
+    <p class="note">The Colab links open with your Google account. The Anki files and the auditor run from chat — ask Muse. / لينكات Colab بتفتح بحساب جوجل بتاعك. ملفات Anki والمدقّق من الشات — اسأل Muse.</p>
   </div>
 
   <p class="note">Each lecture also has a final PDF summary, a full audio narration, a complete video and a NotebookLM audio revision — those are sent directly in chat. / كل محاضرة ليها كمان ملخص PDF وصوت وفيديو كامل ومراجعة صوتية — بتتبعت في الشات.</p>
