@@ -1,6 +1,6 @@
 <!doctype html>
 <!--
-  Hirschsprung's Interactive Summary — build v6.4 (2026-12-19)
+  Hirschsprung's Interactive Summary — build v6.5 (2026-12-23)
   ============================================================
   STRUCTURE (one self-contained file, zero external requests)
     head ......... meta (CSP, theme-color, icon), design tokens, CSS
@@ -21,6 +21,17 @@
   4,693px tall at 1440x900 (an earlier 4,134px figure was
   wrong). Total size (index.html + assets) stays under 3MB.
   CHANGELOG
+    v6.5 2026-12-23 — quiz bank replaced with the merged
+      64-question bank (45 originals + 19 new questions, each
+      checked line by line against the lecture; q11 corrected
+      to "1 in 5000 live births"); exam count choices are now
+      10 / 20 / 64 (64 = all); slide map gained the new
+      questions under their slides; the 3D fallback technical
+      reason now sits under the Retry button on its own line,
+      bright white at 17px with a clear margin so it cannot be
+      missed on the phone. Lecture content, schema 1 and
+      content 6.2 unchanged; saved progress keyed by question
+      id carries over.
     v6.4 2026-12-19 — 3D loader repair after a real failure
       on the user's phone (WhatsApp in-app browser): WebGL
       is probed before three.min.js is fetched, the script
@@ -2100,16 +2111,16 @@ html.js body:not([data-view="2"]):not([data-view="3"]) .study-btn{min-height:48p
 <h2 class="big" id="mapTitle" lang="en" dir="ltr">Slide → Objective → Question Map</h2>
 <p class="subar" dir="rtl" lang="ar">خريطة المحاضرة: كل شريحة وهدفها وأسئلة البنك اللي بتغطيها — دوس على أي سؤال يفتح في وضع التعلّم</p>
 <div class="map-list">
-<div class="map-row"><div class="map-slide">Slide<b>1</b></div><div class="map-main"><h3 dir="auto">Hirschsprung's Disease &amp; Neonatal Intestinal Obstruction</h3><p class="map-obj" dir="rtl" lang="ar">شريحة العنوان — بداية الجزء الأول</p><div class="map-qs"><span class="map-none" dir="rtl" lang="ar">مفيش سؤال في البنك على الشريحة دي لسه</span></div></div></div><div class="map-row"><div class="map-slide">Slide<b>2</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-1">1.1 Learning objectives</a> <span dir="rtl" lang="ar">أهداف التعلم</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> All five learning objectives</p><div class="map-qs"><span class="map-none" dir="rtl" lang="ar">مفيش سؤال في البنك على الشريحة دي لسه</span></div></div></div><div class="map-row"><div class="map-slide">Slide<b>3</b></div><div class="map-main"><h3 dir="auto">Opening case — think Hirschsprung's</h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Recognise the newborn who has not passed meconium in 24–48 h</p><div class="map-qs"><button type="button" class="map-q" data-qid="q01" aria-label="Open q01 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q01">•</span> q01 · Diagnosis</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>4</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-2">1.2 Definition &amp; key numbers</a> <span dir="rtl" lang="ar">التعريف والأرقام الأساسية</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Recognise the newborn who has not passed meconium in 24–48 h</p><div class="map-qs"><button type="button" class="map-q" data-qid="q02" aria-label="Open q02 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q02">•</span> q02 · Definition</button><button type="button" class="map-q" data-qid="q11" aria-label="Open q11 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q11">•</span> q11 · Definition &amp; key numbers</button><button type="button" class="map-q" data-qid="q12" aria-label="Open q12 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q12">•</span> q12 · Definition &amp; key numbers</button><button type="button" class="map-q" data-qid="q13" aria-label="Open q13 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q13">•</span> q13 · Definition &amp; key numbers</button><button type="button" class="map-q" data-qid="q15" aria-label="Open q15 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q15">•</span> q15 · Definition</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>5</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-3">1.3 Normal colon vs Hirschsprung&#x27;s colon</a> <span dir="rtl" lang="ar">القولون الطبيعي مقابل قولون هيرشسبرونج</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Explain why an aganglionic bowel segment causes obstruction</p><div class="map-qs"><button type="button" class="map-q" data-qid="q18" aria-label="Open q18 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q18">•</span> q18 · Pathology — three zones</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>6</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-4">1.4 Etiology — why are the nerves missing?</a> <span dir="rtl" lang="ar">السبب: لماذا تغيب الأعصاب؟</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Explain why an aganglionic bowel segment causes obstruction</p><div class="map-qs"><button type="button" class="map-q" data-qid="q14" aria-label="Open q14 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q14">•</span> q14 · Types by length</button><button type="button" class="map-q" data-qid="q16" aria-label="Open q16 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q16">•</span> q16 · Etiology</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>6</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-5">1.5 Types by length</a> <span dir="rtl" lang="ar">الأنواع حسب الطول</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Explain why an aganglionic bowel segment causes obstruction</p><div class="map-qs"><button type="button" class="map-q" data-qid="q14" aria-label="Open q14 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q14">•</span> q14 · Types by length</button><button type="button" class="map-q" data-qid="q16" aria-label="Open q16 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q16">•</span> q16 · Etiology</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>7</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-6">1.6 Pathology — three zones of bowel</a> <span dir="rtl" lang="ar">المرضية: المناطق الثلاث في الأمعاء</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Explain why an aganglionic bowel segment causes obstruction</p><div class="map-qs"><button type="button" class="map-q" data-qid="q17" aria-label="Open q17 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q17">•</span> q17 · Pathology — three zones</button><button type="button" class="map-q" data-qid="q18" aria-label="Open q18 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q18">•</span> q18 · Pathology — three zones</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>8</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-7">1.7 Clinical manifestations</a> <span dir="rtl" lang="ar">المظاهر السريرية</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Recognise the newborn who has not passed meconium in 24–48 h</p><div class="map-qs"><button type="button" class="map-q" data-qid="q01" aria-label="Open q01 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q01">•</span> q01 · Diagnosis</button><button type="button" class="map-q" data-qid="q19" aria-label="Open q19 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q19">•</span> q19 · Clinical manifestations — newborn</button><button type="button" class="map-q" data-qid="q20" aria-label="Open q20 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q20">•</span> q20 · Clinical manifestations — older child</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>9</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-8">1.8 PR examination — the &#x27;blast sign&#x27;</a> <span dir="rtl" lang="ar">الفحص الشرجي: علامة الانفجار (<bdi lang="en">blast sign</bdi>)</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Recognise the newborn who has not passed meconium in 24–48 h</p><div class="map-qs"><button type="button" class="map-q" data-qid="q21" aria-label="Open q21 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q21">•</span> q21 · PR examination — blast sign</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>10</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-9">1.9 Red flag: Hirschsprung-associated enterocolitis</a> <span dir="rtl" lang="ar">علامة حمراء: التهاب الأمعاء والقولون المرتبط بهيرشسبرونج</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Spot the red flags of enterocolitis — a life-threatening emergency</p><div class="map-qs"><button type="button" class="map-q" data-qid="q04" aria-label="Open q04 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q04">•</span> q04 · Enterocolitis</button><button type="button" class="map-q" data-qid="q22" aria-label="Open q22 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q22">•</span> q22 · Enterocolitis</button><button type="button" class="map-q" data-qid="q23" aria-label="Open q23 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q23">•</span> q23 · Enterocolitis — immediate actions</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>11</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-10">1.10 Diagnostic pathway</a> <span dir="rtl" lang="ar">مسار التشخيص</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Recognise the newborn who has not passed meconium in 24–48 h</p><div class="map-qs"><button type="button" class="map-q" data-qid="q03" aria-label="Open q03 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q03">•</span> q03 · Diagnosis</button><button type="button" class="map-q" data-qid="q24" aria-label="Open q24 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q24">•</span> q24 · Diagnosis</button><button type="button" class="map-q" data-qid="q25" aria-label="Open q25 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q25">•</span> q25 · Diagnosis — X-ray</button><button type="button" class="map-q" data-qid="q28" aria-label="Open q28 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q28">•</span> q28 · Diagnosis — nursing tip</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>12</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-11">1.11 Contrast (barium) enema findings</a> <span dir="rtl" lang="ar">نتائج حقنة الباريوم</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Recognise the newborn who has not passed meconium in 24–48 h</p><div class="map-qs"><button type="button" class="map-q" data-qid="q26" aria-label="Open q26 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q26">•</span> q26 · Diagnosis — contrast enema</button><button type="button" class="map-q" data-qid="q27" aria-label="Open q27 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q27">•</span> q27 · Diagnosis — contrast enema</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>13</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-12">1.12 Rectal biopsy — how is it done?</a> <span dir="rtl" lang="ar">خزعة المستقيم: كيف تُجرى؟</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Recognise the newborn who has not passed meconium in 24–48 h</p><div class="map-qs"><button type="button" class="map-q" data-qid="q29" aria-label="Open q29 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q29">•</span> q29 · Diagnosis — rectal biopsy</button><button type="button" class="map-q" data-qid="q30" aria-label="Open q30 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q30">•</span> q30 · Diagnosis — rectal biopsy</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>14</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-13">1.13 Therapeutic management — the journey</a> <span dir="rtl" lang="ar">العلاج: الرحلة</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Explain why an aganglionic bowel segment causes obstruction</p><div class="map-qs"><button type="button" class="map-q" data-qid="q31" aria-label="Open q31 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q31">•</span> q31 · Treatment — the journey</button><button type="button" class="map-q" data-qid="q32" aria-label="Open q32 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q32">•</span> q32 · Treatment — pull-through</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>15</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-14">1.14 Until definitive surgery</a> <span dir="rtl" lang="ar">حتى الجراحة النهائية</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Explain why an aganglionic bowel segment causes obstruction</p><div class="map-qs"><button type="button" class="map-q" data-qid="q31" aria-label="Open q31 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q31">•</span> q31 · Treatment — the journey</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>16</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-15">1.15 Practical skill: rectal washout step by step</a> <span dir="rtl" lang="ar">مهارة عملية: الغسيل الشرجي خطوة بخطوة</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Perform safe rectal washouts and stoma care, and teach parents</p><div class="map-qs"><button type="button" class="map-q" data-qid="q05" aria-label="Open q05 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q05">•</span> q05 · Rectal washout</button><button type="button" class="map-q" data-qid="q33" aria-label="Open q33 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q33">•</span> q33 · Rectal washout</button><button type="button" class="map-q" data-qid="q34" aria-label="Open q34 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q34">•</span> q34 · Rectal washout — safety</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>17</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-16">1.16 Nursing care — preoperative</a> <span dir="rtl" lang="ar">الرعاية التمريضية قبل الجراحة</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Perform safe rectal washouts and stoma care, and teach parents</p><div class="map-qs"><button type="button" class="map-q" data-qid="q35" aria-label="Open q35 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q35">•</span> q35 · Nursing care — preoperative</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>18</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-17">1.17 Nursing care — postoperative</a> <span dir="rtl" lang="ar">الرعاية التمريضية بعد الجراحة</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Perform safe rectal washouts and stoma care, and teach parents</p><div class="map-qs"><button type="button" class="map-q" data-qid="q06" aria-label="Open q06 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q06">•</span> q06 · Postoperative care</button><button type="button" class="map-q" data-qid="q36" aria-label="Open q36 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q36">•</span> q36 · Nursing care — postoperative</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>19</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-18">1.18 Practical skill: colostomy care</a> <span dir="rtl" lang="ar">مهارة عملية: رعاية الفغرة القولونية</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Perform safe rectal washouts and stoma care, and teach parents</p><div class="map-qs"><button type="button" class="map-q" data-qid="q37" aria-label="Open q37 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q37">•</span> q37 · Colostomy care</button><button type="button" class="map-q" data-qid="q38" aria-label="Open q38 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q38">•</span> q38 · Colostomy care — bag</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>20</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-19">1.19 Teach the parents before discharge</a> <span dir="rtl" lang="ar">تعليم الأهل قبل الخروج</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Perform safe rectal washouts and stoma care, and teach parents</p><div class="map-qs"><button type="button" class="map-q" data-qid="q39" aria-label="Open q39 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q39">•</span> q39 · Parent teaching</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>21</b></div><div class="map-main"><h3 dir="auto">Part 02 — Neonatal Intestinal Obstruction</h3><p class="map-obj" dir="rtl" lang="ar">شريحة عنوان الجزء الثاني</p><div class="map-qs"><span class="map-none" dir="rtl" lang="ar">مفيش سؤال في البنك على الشريحة دي لسه</span></div></div></div><div class="map-row"><div class="map-slide">Slide<b>22</b></div><div class="map-main"><h3 dir="auto"><a href="#s2-1">2.1 Definition &amp; pathology</a> <span dir="rtl" lang="ar">تعريف انسداد الأمعاء عند حديثي الولادة ومرضه</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Prepare a neonate with intestinal obstruction for surgery</p><div class="map-qs"><button type="button" class="map-q" data-qid="q40" aria-label="Open q40 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q40">•</span> q40 · Neonatal obstruction — definition &amp; pathology</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>23–24</b></div><div class="map-main"><h3 dir="auto"><a href="#s2-2">2.2 Causes by level</a> <span dir="rtl" lang="ar">الأسباب حسب المستوى</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Prepare a neonate with intestinal obstruction for surgery</p><div class="map-qs"><button type="button" class="map-q" data-qid="q10" aria-label="Open q10 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q10">•</span> q10 · Associations</button><button type="button" class="map-q" data-qid="q41" aria-label="Open q41 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q41">•</span> q41 · Neonatal obstruction — causes by level</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>25</b></div><div class="map-main"><h3 dir="auto"><a href="#s2-3">2.3 High or low obstruction? Read the baby</a> <span dir="rtl" lang="ar">انسداد عالٍ أم منخفض؟ اقرأ الطفل</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Prepare a neonate with intestinal obstruction for surgery</p><div class="map-qs"><button type="button" class="map-q" data-qid="q07" aria-label="Open q07 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q07">•</span> q07 · Neonatal obstruction — high vs low</button><button type="button" class="map-q" data-qid="q42" aria-label="Open q42 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q42">•</span> q42 · Neonatal obstruction — high vs low</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>26</b></div><div class="map-main"><h3 dir="auto"><a href="#s2-4">2.4 Clinical picture — the six signs</a> <span dir="rtl" lang="ar">الصورة السريرية: العلامات الست</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Prepare a neonate with intestinal obstruction for surgery</p><div class="map-qs"><button type="button" class="map-q" data-qid="q08" aria-label="Open q08 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q08">•</span> q08 · Neonatal obstruction — six signs</button><button type="button" class="map-q" data-qid="q43" aria-label="Open q43 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q43">•</span> q43 · Neonatal obstruction — six signs</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>27</b></div><div class="map-main"><h3 dir="auto"><a href="#s2-5">2.5 Management — first aid &amp; resuscitation</a> <span dir="rtl" lang="ar">العلاج: الإسعاف الأولي والإنعاش</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Prepare a neonate with intestinal obstruction for surgery</p><div class="map-qs"><button type="button" class="map-q" data-qid="q09" aria-label="Open q09 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q09">•</span> q09 · Neonatal obstruction — management</button><button type="button" class="map-q" data-qid="q44" aria-label="Open q44 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q44">•</span> q44 · Neonatal obstruction — management</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>28</b></div><div class="map-main"><h3 dir="auto"><a href="#s2-6">2.6 Investigations &amp; definitive treatment</a> <span dir="rtl" lang="ar">الفحوصات والعلاج النهائي</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Prepare a neonate with intestinal obstruction for surgery</p><div class="map-qs"><button type="button" class="map-q" data-qid="q07" aria-label="Open q07 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q07">•</span> q07 · Neonatal obstruction — high vs low</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>29</b></div><div class="map-main"><h3 dir="auto"><a href="#s2-7">2.7 Nursing care of neonatal obstruction</a> <span dir="rtl" lang="ar">الرعاية التمريضية لانسداد حديثي الولادة</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Prepare a neonate with intestinal obstruction for surgery</p><div class="map-qs"><span class="map-none" dir="rtl" lang="ar">مفيش سؤال في البنك على الشريحة دي لسه</span></div></div></div><div class="map-row"><div class="map-slide">Slide<b>30</b></div><div class="map-main"><h3 dir="auto"><a href="#s3-1">3.1 Case for discussion — Baby Y</a> <span dir="rtl" lang="ar">حالة للمناقشة: الطفل <bdi lang="en">Y</bdi></span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> All five learning objectives</p><div class="map-qs"><button type="button" class="map-q" data-qid="q45" aria-label="Open q45 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q45">•</span> q45 · Case — Baby Y</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>31</b></div><div class="map-main"><h3 dir="auto"><a href="#s3-2">3.2 Key takeaways</a> <span dir="rtl" lang="ar">الخلاصة: ٧ نقاط أساسية</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> All five learning objectives</p><div class="map-qs"><span class="map-none" dir="rtl" lang="ar">مفيش سؤال في البنك على الشريحة دي لسه</span></div></div></div>
+<div class="map-row"><div class="map-slide">Slide<b>1</b></div><div class="map-main"><h3 dir="auto">Hirschsprung's Disease &amp; Neonatal Intestinal Obstruction</h3><p class="map-obj" dir="rtl" lang="ar">شريحة العنوان — بداية الجزء الأول</p><div class="map-qs"><span class="map-none" dir="rtl" lang="ar">مفيش سؤال في البنك على الشريحة دي لسه</span></div></div></div><div class="map-row"><div class="map-slide">Slide<b>2</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-1">1.1 Learning objectives</a> <span dir="rtl" lang="ar">أهداف التعلم</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> All five learning objectives</p><div class="map-qs"><button type="button" class="map-q" data-qid="q46" aria-label="Open q46 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q46">•</span> q46 · Learning objectives</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>3</b></div><div class="map-main"><h3 dir="auto">Opening case — think Hirschsprung's</h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Recognise the newborn who has not passed meconium in 24–48 h</p><div class="map-qs"><button type="button" class="map-q" data-qid="q01" aria-label="Open q01 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q01">•</span> q01 · Diagnosis</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>4</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-2">1.2 Definition &amp; key numbers</a> <span dir="rtl" lang="ar">التعريف والأرقام الأساسية</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Recognise the newborn who has not passed meconium in 24–48 h</p><div class="map-qs"><button type="button" class="map-q" data-qid="q02" aria-label="Open q02 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q02">•</span> q02 · Definition</button><button type="button" class="map-q" data-qid="q11" aria-label="Open q11 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q11">•</span> q11 · Definition &amp; key numbers</button><button type="button" class="map-q" data-qid="q12" aria-label="Open q12 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q12">•</span> q12 · Definition &amp; key numbers</button><button type="button" class="map-q" data-qid="q13" aria-label="Open q13 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q13">•</span> q13 · Definition &amp; key numbers</button><button type="button" class="map-q" data-qid="q15" aria-label="Open q15 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q15">•</span> q15 · Definition</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>5</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-3">1.3 Normal colon vs Hirschsprung&#x27;s colon</a> <span dir="rtl" lang="ar">القولون الطبيعي مقابل قولون هيرشسبرونج</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Explain why an aganglionic bowel segment causes obstruction</p><div class="map-qs"><button type="button" class="map-q" data-qid="q18" aria-label="Open q18 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q18">•</span> q18 · Pathology — three zones</button><button type="button" class="map-q" data-qid="q47" aria-label="Open q47 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q47">•</span> q47 · Normal vs Hirschsprung colon</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>6</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-4">1.4 Etiology — why are the nerves missing?</a> <span dir="rtl" lang="ar">السبب: لماذا تغيب الأعصاب؟</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Explain why an aganglionic bowel segment causes obstruction</p><div class="map-qs"><button type="button" class="map-q" data-qid="q14" aria-label="Open q14 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q14">•</span> q14 · Types by length</button><button type="button" class="map-q" data-qid="q16" aria-label="Open q16 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q16">•</span> q16 · Etiology</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>6</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-5">1.5 Types by length</a> <span dir="rtl" lang="ar">الأنواع حسب الطول</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Explain why an aganglionic bowel segment causes obstruction</p><div class="map-qs"><button type="button" class="map-q" data-qid="q14" aria-label="Open q14 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q14">•</span> q14 · Types by length</button><button type="button" class="map-q" data-qid="q16" aria-label="Open q16 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q16">•</span> q16 · Etiology</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>7</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-6">1.6 Pathology — three zones of bowel</a> <span dir="rtl" lang="ar">المرضية: المناطق الثلاث في الأمعاء</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Explain why an aganglionic bowel segment causes obstruction</p><div class="map-qs"><button type="button" class="map-q" data-qid="q17" aria-label="Open q17 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q17">•</span> q17 · Pathology — three zones</button><button type="button" class="map-q" data-qid="q18" aria-label="Open q18 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q18">•</span> q18 · Pathology — three zones</button><button type="button" class="map-q" data-qid="q47" aria-label="Open q47 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q47">•</span> q47 · Normal vs Hirschsprung colon</button><button type="button" class="map-q" data-qid="q48" aria-label="Open q48 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q48">•</span> q48 · Pathology — three zones of bowel</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>8</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-7">1.7 Clinical manifestations</a> <span dir="rtl" lang="ar">المظاهر السريرية</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Recognise the newborn who has not passed meconium in 24–48 h</p><div class="map-qs"><button type="button" class="map-q" data-qid="q01" aria-label="Open q01 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q01">•</span> q01 · Diagnosis</button><button type="button" class="map-q" data-qid="q19" aria-label="Open q19 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q19">•</span> q19 · Clinical manifestations — newborn</button><button type="button" class="map-q" data-qid="q20" aria-label="Open q20 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q20">•</span> q20 · Clinical manifestations — older child</button><button type="button" class="map-q" data-qid="q49" aria-label="Open q49 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q49">•</span> q49 · Clinical manifestations</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>9</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-8">1.8 PR examination — the &#x27;blast sign&#x27;</a> <span dir="rtl" lang="ar">الفحص الشرجي: علامة الانفجار (<bdi lang="en">blast sign</bdi>)</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Recognise the newborn who has not passed meconium in 24–48 h</p><div class="map-qs"><button type="button" class="map-q" data-qid="q21" aria-label="Open q21 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q21">•</span> q21 · PR examination — blast sign</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>10</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-9">1.9 Red flag: Hirschsprung-associated enterocolitis</a> <span dir="rtl" lang="ar">علامة حمراء: التهاب الأمعاء والقولون المرتبط بهيرشسبرونج</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Spot the red flags of enterocolitis — a life-threatening emergency</p><div class="map-qs"><button type="button" class="map-q" data-qid="q04" aria-label="Open q04 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q04">•</span> q04 · Enterocolitis</button><button type="button" class="map-q" data-qid="q22" aria-label="Open q22 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q22">•</span> q22 · Enterocolitis</button><button type="button" class="map-q" data-qid="q23" aria-label="Open q23 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q23">•</span> q23 · Enterocolitis — immediate actions</button><button type="button" class="map-q" data-qid="q50" aria-label="Open q50 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q50">•</span> q50 · Red flag: Hirschsprung-associated enterocolitis</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>11</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-10">1.10 Diagnostic pathway</a> <span dir="rtl" lang="ar">مسار التشخيص</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Recognise the newborn who has not passed meconium in 24–48 h</p><div class="map-qs"><button type="button" class="map-q" data-qid="q03" aria-label="Open q03 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q03">•</span> q03 · Diagnosis</button><button type="button" class="map-q" data-qid="q24" aria-label="Open q24 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q24">•</span> q24 · Diagnosis</button><button type="button" class="map-q" data-qid="q25" aria-label="Open q25 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q25">•</span> q25 · Diagnosis — X-ray</button><button type="button" class="map-q" data-qid="q28" aria-label="Open q28 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q28">•</span> q28 · Diagnosis — nursing tip</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>12</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-11">1.11 Contrast (barium) enema findings</a> <span dir="rtl" lang="ar">نتائج حقنة الباريوم</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Recognise the newborn who has not passed meconium in 24–48 h</p><div class="map-qs"><button type="button" class="map-q" data-qid="q26" aria-label="Open q26 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q26">•</span> q26 · Diagnosis — contrast enema</button><button type="button" class="map-q" data-qid="q27" aria-label="Open q27 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q27">•</span> q27 · Diagnosis — contrast enema</button><button type="button" class="map-q" data-qid="q51" aria-label="Open q51 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q51">•</span> q51 · Diagnostic pathway</button><button type="button" class="map-q" data-qid="q52" aria-label="Open q52 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q52">•</span> q52 · Contrast Enema</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>13</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-12">1.12 Rectal biopsy — how is it done?</a> <span dir="rtl" lang="ar">خزعة المستقيم: كيف تُجرى؟</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Recognise the newborn who has not passed meconium in 24–48 h</p><div class="map-qs"><button type="button" class="map-q" data-qid="q29" aria-label="Open q29 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q29">•</span> q29 · Diagnosis — rectal biopsy</button><button type="button" class="map-q" data-qid="q30" aria-label="Open q30 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q30">•</span> q30 · Diagnosis — rectal biopsy</button><button type="button" class="map-q" data-qid="q53" aria-label="Open q53 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q53">•</span> q53 · Rectal Biopsy</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>14</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-13">1.13 Therapeutic management — the journey</a> <span dir="rtl" lang="ar">العلاج: الرحلة</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Explain why an aganglionic bowel segment causes obstruction</p><div class="map-qs"><button type="button" class="map-q" data-qid="q31" aria-label="Open q31 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q31">•</span> q31 · Treatment — the journey</button><button type="button" class="map-q" data-qid="q32" aria-label="Open q32 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q32">•</span> q32 · Treatment — pull-through</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>15</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-14">1.14 Until definitive surgery</a> <span dir="rtl" lang="ar">حتى الجراحة النهائية</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Explain why an aganglionic bowel segment causes obstruction</p><div class="map-qs"><button type="button" class="map-q" data-qid="q31" aria-label="Open q31 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q31">•</span> q31 · Treatment — the journey</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>16</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-15">1.15 Practical skill: rectal washout step by step</a> <span dir="rtl" lang="ar">مهارة عملية: الغسيل الشرجي خطوة بخطوة</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Perform safe rectal washouts and stoma care, and teach parents</p><div class="map-qs"><button type="button" class="map-q" data-qid="q05" aria-label="Open q05 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q05">•</span> q05 · Rectal washout</button><button type="button" class="map-q" data-qid="q33" aria-label="Open q33 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q33">•</span> q33 · Rectal washout</button><button type="button" class="map-q" data-qid="q34" aria-label="Open q34 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q34">•</span> q34 · Rectal washout — safety</button><button type="button" class="map-q" data-qid="q54" aria-label="Open q54 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q54">•</span> q54 · Rectal Washout</button><button type="button" class="map-q" data-qid="q55" aria-label="Open q55 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q55">•</span> q55 · Rectal Washout</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>17</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-16">1.16 Nursing care — preoperative</a> <span dir="rtl" lang="ar">الرعاية التمريضية قبل الجراحة</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Perform safe rectal washouts and stoma care, and teach parents</p><div class="map-qs"><button type="button" class="map-q" data-qid="q35" aria-label="Open q35 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q35">•</span> q35 · Nursing care — preoperative</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>18</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-17">1.17 Nursing care — postoperative</a> <span dir="rtl" lang="ar">الرعاية التمريضية بعد الجراحة</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Perform safe rectal washouts and stoma care, and teach parents</p><div class="map-qs"><button type="button" class="map-q" data-qid="q06" aria-label="Open q06 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q06">•</span> q06 · Postoperative care</button><button type="button" class="map-q" data-qid="q36" aria-label="Open q36 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q36">•</span> q36 · Nursing care — postoperative</button><button type="button" class="map-q" data-qid="q56" aria-label="Open q56 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q56">•</span> q56 · Postoperative Nursing Care</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>19</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-18">1.18 Practical skill: colostomy care</a> <span dir="rtl" lang="ar">مهارة عملية: رعاية الفغرة القولونية</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Perform safe rectal washouts and stoma care, and teach parents</p><div class="map-qs"><button type="button" class="map-q" data-qid="q37" aria-label="Open q37 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q37">•</span> q37 · Colostomy care</button><button type="button" class="map-q" data-qid="q38" aria-label="Open q38 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q38">•</span> q38 · Colostomy care — bag</button><button type="button" class="map-q" data-qid="q57" aria-label="Open q57 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q57">•</span> q57 · Colostomy Care</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>20</b></div><div class="map-main"><h3 dir="auto"><a href="#s1-19">1.19 Teach the parents before discharge</a> <span dir="rtl" lang="ar">تعليم الأهل قبل الخروج</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Perform safe rectal washouts and stoma care, and teach parents</p><div class="map-qs"><button type="button" class="map-q" data-qid="q39" aria-label="Open q39 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q39">•</span> q39 · Parent teaching</button><button type="button" class="map-q" data-qid="q58" aria-label="Open q58 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q58">•</span> q58 · Parent Education</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>21</b></div><div class="map-main"><h3 dir="auto">Part 02 — Neonatal Intestinal Obstruction</h3><p class="map-obj" dir="rtl" lang="ar">شريحة عنوان الجزء الثاني</p><div class="map-qs"><span class="map-none" dir="rtl" lang="ar">مفيش سؤال في البنك على الشريحة دي لسه</span></div></div></div><div class="map-row"><div class="map-slide">Slide<b>22</b></div><div class="map-main"><h3 dir="auto"><a href="#s2-1">2.1 Definition &amp; pathology</a> <span dir="rtl" lang="ar">تعريف انسداد الأمعاء عند حديثي الولادة ومرضه</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Prepare a neonate with intestinal obstruction for surgery</p><div class="map-qs"><button type="button" class="map-q" data-qid="q40" aria-label="Open q40 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q40">•</span> q40 · Neonatal obstruction — definition &amp; pathology</button><button type="button" class="map-q" data-qid="q59" aria-label="Open q59 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q59">•</span> q59 · Pathology</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>23–24</b></div><div class="map-main"><h3 dir="auto"><a href="#s2-2">2.2 Causes by level</a> <span dir="rtl" lang="ar">الأسباب حسب المستوى</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Prepare a neonate with intestinal obstruction for surgery</p><div class="map-qs"><button type="button" class="map-q" data-qid="q10" aria-label="Open q10 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q10">•</span> q10 · Associations</button><button type="button" class="map-q" data-qid="q41" aria-label="Open q41 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q41">•</span> q41 · Neonatal obstruction — causes by level</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>25</b></div><div class="map-main"><h3 dir="auto"><a href="#s2-3">2.3 High or low obstruction? Read the baby</a> <span dir="rtl" lang="ar">انسداد عالٍ أم منخفض؟ اقرأ الطفل</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Prepare a neonate with intestinal obstruction for surgery</p><div class="map-qs"><button type="button" class="map-q" data-qid="q07" aria-label="Open q07 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q07">•</span> q07 · Neonatal obstruction — high vs low</button><button type="button" class="map-q" data-qid="q42" aria-label="Open q42 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q42">•</span> q42 · Neonatal obstruction — high vs low</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>26</b></div><div class="map-main"><h3 dir="auto"><a href="#s2-4">2.4 Clinical picture — the six signs</a> <span dir="rtl" lang="ar">الصورة السريرية: العلامات الست</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Prepare a neonate with intestinal obstruction for surgery</p><div class="map-qs"><button type="button" class="map-q" data-qid="q08" aria-label="Open q08 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q08">•</span> q08 · Neonatal obstruction — six signs</button><button type="button" class="map-q" data-qid="q43" aria-label="Open q43 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q43">•</span> q43 · Neonatal obstruction — six signs</button><button type="button" class="map-q" data-qid="q60" aria-label="Open q60 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q60">•</span> q60 · Clinical picture</button><button type="button" class="map-q" data-qid="q61" aria-label="Open q61 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q61">•</span> q61 · Clinical picture</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>27</b></div><div class="map-main"><h3 dir="auto"><a href="#s2-5">2.5 Management — first aid &amp; resuscitation</a> <span dir="rtl" lang="ar">العلاج: الإسعاف الأولي والإنعاش</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Prepare a neonate with intestinal obstruction for surgery</p><div class="map-qs"><button type="button" class="map-q" data-qid="q09" aria-label="Open q09 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q09">•</span> q09 · Neonatal obstruction — management</button><button type="button" class="map-q" data-qid="q44" aria-label="Open q44 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q44">•</span> q44 · Neonatal obstruction — management</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>28</b></div><div class="map-main"><h3 dir="auto"><a href="#s2-6">2.6 Investigations &amp; definitive treatment</a> <span dir="rtl" lang="ar">الفحوصات والعلاج النهائي</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Prepare a neonate with intestinal obstruction for surgery</p><div class="map-qs"><button type="button" class="map-q" data-qid="q07" aria-label="Open q07 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q07">•</span> q07 · Neonatal obstruction — high vs low</button><button type="button" class="map-q" data-qid="q62" aria-label="Open q62 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q62">•</span> q62 · Investigations</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>29</b></div><div class="map-main"><h3 dir="auto"><a href="#s2-7">2.7 Nursing care of neonatal obstruction</a> <span dir="rtl" lang="ar">الرعاية التمريضية لانسداد حديثي الولادة</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> Prepare a neonate with intestinal obstruction for surgery</p><div class="map-qs"><button type="button" class="map-q" data-qid="q63" aria-label="Open q63 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q63">•</span> q63 · Nursing care</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>30</b></div><div class="map-main"><h3 dir="auto"><a href="#s3-1">3.1 Case for discussion — Baby Y</a> <span dir="rtl" lang="ar">حالة للمناقشة: الطفل <bdi lang="en">Y</bdi></span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> All five learning objectives</p><div class="map-qs"><button type="button" class="map-q" data-qid="q45" aria-label="Open q45 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q45">•</span> q45 · Case — Baby Y</button><button type="button" class="map-q" data-qid="q64" aria-label="Open q64 in learn mode — افتح السؤال في وضع التعلّم"><span class="qst" data-qst="q64">•</span> q64 · Case for discussion</button></div></div></div><div class="map-row"><div class="map-slide">Slide<b>31</b></div><div class="map-main"><h3 dir="auto"><a href="#s3-2">3.2 Key takeaways</a> <span dir="rtl" lang="ar">الخلاصة: ٧ نقاط أساسية</span></h3><p class="map-obj" lang="en" dir="ltr"><b>Objective:</b> All five learning objectives</p><div class="map-qs"><span class="map-none" dir="rtl" lang="ar">مفيش سؤال في البنك على الشريحة دي لسه</span></div></div></div>
 </div>
 </section>
 <section id="quiz" data-sec-id="sec-quiz" data-level="2">
-<h2 class="big" lang="en" dir="ltr">Self-Test — 45 Questions</h2>
+<h2 class="big" lang="en" dir="ltr">Self-Test — 64 Questions</h2>
 <p class="subar" dir="rtl" lang="ar">اختبر نفسك — الأسئلة بالإنجليزي زي الامتحان، والشرح بالعربي بعد كل إجابة</p>
 <div class="quizcard" id="quizCard">
 <div id="qPicker">
 <div class="qz-modes" role="group" aria-label="Quiz mode — وضع الاختبار">
-<button type="button" class="qz-mode on" data-mode="learn" aria-pressed="true"><b>Learn — <bdi lang="ar">تعلّم</bdi></b><span dir="rtl" lang="ar">الـ ٤٥ سؤال كلهم، وشرح فوري بعد كل إجابة</span></button>
+<button type="button" class="qz-mode on" data-mode="learn" aria-pressed="true"><b>Learn — <bdi lang="ar">تعلّم</bdi></b><span dir="rtl" lang="ar">الـ ٦٤ سؤال كلهم، وشرح فوري بعد كل إجابة</span></button>
 <button type="button" class="qz-mode" data-mode="exam" aria-pressed="false"><b>Exam — <bdi lang="ar">امتحان</bdi></b><span dir="rtl" lang="ar">أسئلة مختارة ومؤقت اختياري، والشرح بعد التسليم</span></button>
 <button type="button" class="qz-mode" data-mode="weak" aria-pressed="false"><b>Weak points — <bdi lang="ar">نقاط الضعف</bdi></b><span dir="rtl" lang="ar">الأسئلة اللي غلطت فيها والكروت الضعيفة بس</span></button>
 </div>
@@ -2118,7 +2129,7 @@ html.js body:not([data-view="2"]):not([data-view="3"]) .study-btn{min-height:48p
 <select id="qCountSel">
 <option value="10">10</option>
 <option value="20">20</option>
-<option value="45" selected>45 — الكل (all)</option>
+<option value="64" selected>64 — الكل (all)</option>
 </select></label>
 <label><span dir="rtl" lang="ar">المؤقت</span> Timer
 <select id="qTimerSel">
@@ -2264,7 +2275,7 @@ html.js body:not([data-view="2"]):not([data-view="3"]) .study-btn{min-height:48p
 <span dir="rtl" lang="ar">النسخة التفاعلية من ملخص المحاضرة — إنجليزي أولًا والشرح العربي تحت كل نقطة</span>
 <div class="hsd-controls" role="group" aria-label="Saved progress — التقدم المحفوظ"><button type="button" id="hsdExport">تصدير التقدم — <bdi lang="en">Export progress</bdi></button><button type="button" id="hsdImport">استيراد التقدم — <bdi lang="en">Import progress</bdi></button><button type="button" id="hsdReset">تصفير التقدم — <bdi lang="en">Reset progress</bdi></button><button type="button" id="hsdExportErrors">تصدير سجل الأخطاء — <bdi lang="en">Export error log</bdi></button><input type="file" id="hsdImportFile" accept="application/json,.json" hidden></div>
 <p class="hsd-status" id="hsdStatus" role="status" aria-live="polite"></p>
-<p class="build-stamp">Build v6.4 · 2026-12-19 · schema 1 · content 6.2</p></footer>
+<p class="build-stamp">Build v6.5 · 2026-12-23 · schema 1 · content 6.2</p></footer>
 </main>
 
 <!-- data layer: lecture data, split from structure and design -->
@@ -2885,10 +2896,10 @@ html.js body:not([data-view="2"]):not([data-view="3"]) .study-btn{min-height:48p
      "key": "B"
     },
     {
-     "ar": "مولود واحد من كل ٥٠٠٠٠ مولود حي",
-     "en": "1 in 50000 live births",
-     "explain_ar": "خطأ: ١ من ٥٠٠٠٠ أندر بكثير من رقم المحاضرة ١ من ٥٠٠٠.",
-     "explain_en": "Wrong. 1 in 50000 is far rarer than the lecture figure of 1 in 5000 live births.",
+     "ar": "مولود واحد من كل ٥٠٠٠ مولود حي",
+     "en": "1 in 5000 live births",
+     "explain_ar": "صحيح. المحاضرة تقول مولود واحد من كل ٥٠٠٠ مولود حي (الشريحة ٤).",
+     "explain_en": "Correct. The lecture gives 1 in 5000 live births (slide 4).",
      "key": "C"
     },
     {
@@ -4336,6 +4347,805 @@ html.js body:not([data-view="2"]):not([data-view="3"]) .study-btn{min-height:48p
    "stem_en": "Baby Y is 3 days old, a term boy. He has not passed meconium since birth, his abdomen is progressively distended, he started green vomiting this morning, and on PR the rectum is tight, then a gush of gas and stool follows. What is the most likely diagnosis, and which test confirms it?",
    "topic": "Case — Baby Y",
    "type": "scenario"
+  },
+  {
+   "id": "q46",
+   "topic": "Learning objectives",
+   "type": "fact",
+   "stem_en": "According to the lecture, what is the most important practical lesson taught by Florence Nightingale in Notes on Nursing (1859)?",
+   "stem_ar": "وفقًا للمحاضرة، ما هو أهم درس عملي علمته فلورنس نايتنجيل في كتابها ملاحظات عن التمريض (١٨٥٩)؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "To teach nurses what to observe",
+     "ar": "تعليمهن ماذا يلاحظن",
+     "explain_en": "Accurate observation by nurses is what saves the patient.",
+     "explain_ar": "الملاحظة الدقيقة من قِبل الممرضات هي ما ينقذ المريض."
+    },
+    {
+     "key": "B",
+     "en": "To master the surgical technique",
+     "ar": "إتقان التقنية الجراحية",
+     "explain_en": "The quote specifically focuses on observation rather than surgical technique.",
+     "explain_ar": "الاقتباس يركز تحديدًا على الملاحظة وليس التقنية الجراحية."
+    },
+    {
+     "key": "C",
+     "en": "To administer antibiotics on time",
+     "ar": "إعطاء المضادات الحيوية في موعدها",
+     "explain_en": "While antibiotics are important, the quote emphasizes observation.",
+     "explain_ar": "بينما المضادات الحيوية مهمة، إلا أن الاقتباس يؤكد على الملاحظة."
+    },
+    {
+     "key": "D",
+     "en": "To perform rectal washouts independently",
+     "ar": "إجراء الغسيل الشرجي بشكل مستقل",
+     "explain_en": "The lesson is about clinical vigilance and observation.",
+     "explain_ar": "الدرس يتعلق باليقظة السريرية والملاحظة."
+    }
+   ],
+   "correct": "A",
+   "slide": [
+    2
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q47",
+   "topic": "Normal vs Hirschsprung colon",
+   "type": "fact",
+   "stem_en": "In Hirschsprung's disease, what is the pathological appearance of the bowel segment directly above the aganglionic zone?",
+   "stem_ar": "في مرض هيرشسبرونج، ما هو المظهر المرضي لجزء الأمعاء الموجود مباشرة فوق المنطقة الخالية من العقد؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "Narrow and spastic",
+     "ar": "ضيق ومتشنج",
+     "explain_en": "The narrow and spastic segment is the aganglionic zone itself.",
+     "explain_ar": "الجزء الضيق والمتشنج هو المنطقة الخالية من العقد نفسها."
+    },
+    {
+     "key": "B",
+     "en": "Massively dilated and hypertrophied",
+     "ar": "متسع بشدة ومتضخم",
+     "explain_en": "The normal colon above the block works hard and becomes massively dilated (megacolon).",
+     "explain_ar": "القولون السليم فوق الانسداد يعمل بجد ويصبح متسعًا بشدة (تضخم القولون)."
+    },
+    {
+     "key": "C",
+     "en": "Normal in caliber with intact ganglion cells",
+     "ar": "طبيعي الحجم مع خلايا عقدية سليمة",
+     "explain_en": "It is not normal in caliber; it hypertrophies due to working hard against the obstruction.",
+     "explain_ar": "ليس طبيعي الحجم؛ بل يتضخم نتيجة العمل بجهد ضد الانسداد."
+    },
+    {
+     "key": "D",
+     "en": "Atretic and fibrous",
+     "ar": "مرتق وليفي",
+     "explain_en": "Atresia is a different congenital anomaly.",
+     "explain_ar": "الرتوق تشوهات خلقية مختلفة."
+    }
+   ],
+   "correct": "B",
+   "slide": [
+    5,
+    7
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q48",
+   "topic": "Pathology — three zones of bowel",
+   "type": "fact",
+   "stem_en": "What is the characteristic shape of the transition zone in Hirschsprung's disease?",
+   "stem_ar": "ما هو الشكل المميز لمنطقة الانتقال في مرض هيرشسبرونج؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "Funnel-shaped",
+     "ar": "على شكل قمع",
+     "explain_en": "The hypoganglionic transition zone is funnel-shaped.",
+     "explain_ar": "منطقة الانتقال قليلة العقد تكون على شكل قمع."
+    },
+    {
+     "key": "B",
+     "en": "Spherical",
+     "ar": "كروي",
+     "explain_en": "It is not spherical.",
+     "explain_ar": "ليست كروية."
+    },
+    {
+     "key": "C",
+     "en": "Cylindrical with uniform caliber",
+     "ar": "أسطواني بقطر موحد",
+     "explain_en": "It tapers from dilated to narrow, creating a funnel shape.",
+     "explain_ar": "تتدرج من الاتساع إلى الضيق لتشكل شكل القمع."
+    },
+    {
+     "key": "D",
+     "en": "Hourglass with strictures",
+     "ar": "على شكل ساعة رملية مع تضيقات",
+     "explain_en": "The transition zone is a gradual tapering funnel.",
+     "explain_ar": "منطقة الانتقال هي قمع متدرج."
+    }
+   ],
+   "correct": "A",
+   "slide": [
+    7
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q49",
+   "topic": "Clinical manifestations",
+   "type": "scenario",
+   "stem_en": "A full-term newborn has not passed meconium in 36 hours. What percentage of normal term babies pass meconium within the first 24 hours?",
+   "stem_ar": "مولود مكتمل النمو لم يخرج العقي خلال ٣٦ ساعة. ما هي نسبة المواليد الطبيعيين مكتملي النمو الذين يخرجون العقي خلال أول ٢٤ ساعة؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "50%",
+     "ar": "٥٠٪",
+     "explain_en": "Normal passage rate within 24 hours is much higher.",
+     "explain_ar": "معدل الإخراج الطبيعي خلال ٢٤ ساعة أعلى بكثير."
+    },
+    {
+     "key": "B",
+     "en": "70%",
+     "ar": "٧٠٪",
+     "explain_en": "The percentage specified in the lecture is higher than 70%.",
+     "explain_ar": "النسبة المذكورة في المحاضرة أعلى من ٧٠٪."
+    },
+    {
+     "key": "C",
+     "en": "90%",
+     "ar": "٩٠٪",
+     "explain_en": "90% of normal term babies pass meconium within 24 hours.",
+     "explain_ar": "٩٠٪ من المواليد الطبيعيين مكتملي النمو يخرجون العقي خلال ٢٤ ساعة."
+    },
+    {
+     "key": "D",
+     "en": "99%",
+     "ar": "٩٩٪",
+     "explain_en": "The standard reference value taught is 90%.",
+     "explain_ar": "القيمة المرجعية القياسية التي تم تدريسها هي ٩٠٪."
+    }
+   ],
+   "correct": "C",
+   "slide": [
+    8
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q50",
+   "topic": "Red flag: Hirschsprung-associated enterocolitis",
+   "type": "fact",
+   "stem_en": "What is recognized as the leading cause of death in patients with Hirschsprung's disease?",
+   "stem_ar": "ما هو المعروف باعتباره السبب الرئيسي للوفاة لدى مرضى هيرشسبرونج؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "Hirschsprung-associated enterocolitis",
+     "ar": "التهاب الأمعاء والقولون المرتبط بهيرشسبرونج",
+     "explain_en": "Enterocolitis is a life-threatening emergency and the main cause of death.",
+     "explain_ar": "التهاب الأمعاء والقولون طارئ مهدد للحياة وهو السبب الرئيسي للوفاة."
+    },
+    {
+     "key": "B",
+     "en": "Intestinal perforation from contrast enema",
+     "ar": "انثقاب الأمعاء من حقنة الصبغة",
+     "explain_en": "Perforation is a complication, but enterocolitis is the main cause of death.",
+     "explain_ar": "الانثقاب مضاعفة، ولكن التهاب الأمعاء هو السبب الرئيسي للوفاة."
+    },
+    {
+     "key": "C",
+     "en": "Surgical anastomotic leak",
+     "ar": "تسريب التوصيل الجراحي",
+     "explain_en": "Anastomotic leaks happen postoperatively, but enterocolitis can occur pre- and post-op as the primary mortality factor.",
+     "explain_ar": "تسريب التوصيل يحدث بعد الجراحة، ولكن التهاب الأمعاء يمكن أن يحدث قبل وبعد العملية كعامل وفاة رئيسي."
+    },
+    {
+     "key": "D",
+     "en": "Short bowel syndrome",
+     "ar": "متلازمة الأمعاء القصيرة",
+     "explain_en": "This is rare compared to enterocolitis.",
+     "explain_ar": "هذا نادر مقارنة بالتهاب الأمعاء."
+    }
+   ],
+   "correct": "A",
+   "slide": [
+    10
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q51",
+   "topic": "Diagnostic pathway",
+   "type": "fact",
+   "stem_en": "Following a contrast enema in a child evaluated for Hirschsprung's disease, what radiological finding at 24 hours is diagnostically significant?",
+   "stem_ar": "بعد إجراء حقنة صبغة لطفل يتم تقييمه لمرض هيرشسبرونج، ما هي النتيجة الشعاعية عند ٢٤ ساعة التي تعتبر ذات دلالة تشخيصية؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "Complete clearance of all contrast medium",
+     "ar": "التخلص الكامل من كل مادة الصبغة",
+     "explain_en": "Normal colons clear contrast, whereas delayed evacuation is significant.",
+     "explain_ar": "القولون الطبيعي يتخلص من الصبغة، بينما الإخلاء المتأخر له دلالة."
+    },
+    {
+     "key": "B",
+     "en": "Retention of contrast material in the colon",
+     "ar": "احتجاز مادة الصبغة في القولون",
+     "explain_en": "Checking that the baby evacuates and taking a 24-hour film to look for retained contrast is part of the diagnosis.",
+     "explain_ar": "التأكد من إفراغ الطفل وأخذ صورة بعد ٢٤ ساعة للبحث عن الصبغة المحتجزة هو جزء من التشخيص."
+    },
+    {
+     "key": "C",
+     "en": "Migration of contrast into the stomach",
+     "ar": "هجرة الصبغة إلى المعدة",
+     "explain_en": "Contrast does not reflux all the way to the stomach.",
+     "explain_ar": "الصبغة لا ترتد طوال الطريق إلى المعدة."
+    },
+    {
+     "key": "D",
+     "en": "Free air under the diaphragm",
+     "ar": "هواء حر تحت الحجاب الحاجز",
+     "explain_en": "Free air indicates perforation, not retention.",
+     "explain_ar": "الهواء الحر يشير إلى الانثقاب وليس الاحتجاز."
+    }
+   ],
+   "correct": "B",
+   "slide": [
+    12
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q52",
+   "topic": "Contrast Enema",
+   "type": "scenario",
+   "stem_en": "A 4-day-old infant with suspected intestinal perforation undergoes a contrast enema. Which contrast medium should be preferred to avoid severe chemical peritonitis if extravasation occurs?",
+   "stem_ar": "رضيع عمره ٤ أيام يشتبه في إصابته بانثقاب معوي خضع لحقنة باريوم. ما هي مادة الصبغة التي يجب تفضيلها لتجنب التهاب الصفاق الكيميائي الشديد في حالة حدوث تسرب؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "Barium sulfate",
+     "ar": "كبريتات الباريوم",
+     "explain_en": "Incorrect. Barium causes severe peritonitis if it leaks outside the bowel.",
+     "explain_ar": "غير صحيح. الباريوم يسبب التهابًا شديدًا في البطن إذا تسرب خارج الأمعاء."
+    },
+    {
+     "key": "B",
+     "en": "Gastrografin (water-soluble contrast)",
+     "ar": "جاستروجرافين (صبغة قابلة للذوبان في الماء)",
+     "explain_en": "Correct. Gastrografin is water-soluble, absorbed, and safer if perforation or obstruction is suspected.",
+     "explain_ar": "صحيح. الجاستروجرافين قابل للذوبان في الماء ويُمتص وأكثر أمانًا عند الاشتباه في انثقاب."
+    },
+    {
+     "key": "C",
+     "en": "Dense oily contrast",
+     "ar": "صبغة زيتية كثيفة",
+     "explain_en": "Incorrect. Oily contrasts are not used for bowel obstruction or perforation.",
+     "explain_ar": "غير صحيح. الصبغات الزيتية لا تستخدم لانسداد الأمعاء أو انثقابها."
+    },
+    {
+     "key": "D",
+     "en": "Oral barium diluted with milk",
+     "ar": "باريوم فموي مخفف بالحليب",
+     "explain_en": "Incorrect. Barium is contraindicated if perforation is suspected.",
+     "explain_ar": "غير صحيح. الباريوم ممنوع إذا كان هناك اشتباه في انثقاب."
+    }
+   ],
+   "correct": "B",
+   "slide": [
+    12
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q53",
+   "topic": "Rectal Biopsy",
+   "type": "scenario",
+   "stem_en": "A nurse is monitoring an infant who just underwent a suction rectal biopsy. Which of the following complications should the nurse specifically watch for and check the nappy for?",
+   "stem_ar": "تراقب ممرضة رضيعًا خضع للتو لخزعة شفط مستقيمية. ما هي المضاعفات التالية التي يجب على الممرضة مراقبتها وفحص الحفاض من أجلها؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "Rectal bleeding",
+     "ar": "نزيف شرجي",
+     "explain_en": "Correct. Rectal bleeding is what the nurse watches for after a suction biopsy, checked by inspecting the nappy.",
+     "explain_ar": "صحيح. النزيف الشرجي هو ما تراقبه الممرضة بعد خزعة الشفط، ويُكشف عنه بفحص الحفاض."
+    },
+    {
+     "key": "B",
+     "en": "Jaundice",
+     "ar": "صفراء",
+     "explain_en": "Incorrect. Jaundice is not related to rectal biopsy.",
+     "explain_ar": "غير صحيح. الصفراء لا علاقة لها بخزعة المستقيم."
+    },
+    {
+     "key": "C",
+     "en": "Acute appendicitis",
+     "ar": "التهاب الزائدة الدودية الحاد",
+     "explain_en": "Incorrect. Appendicitis is unrelated to rectal biopsy.",
+     "explain_ar": "غير صحيح. الزائدة الدودية لا علاقة لها بخزعة المستقيم."
+    },
+    {
+     "key": "D",
+     "en": "Intussusception",
+     "ar": "انغلاف معوي",
+     "explain_en": "Incorrect. Intussusception is not a complication of suction biopsy.",
+     "explain_ar": "غير صحيح. الانغلاف المعوي ليس مضاعفة لخزعة الشفط."
+    }
+   ],
+   "correct": "A",
+   "slide": [
+    13
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q54",
+   "topic": "Rectal Washout",
+   "type": "fact",
+   "stem_en": "Which fluid type is strictly contraindicated for performing rectal washouts in Hirschsprung's disease, and why?",
+   "stem_ar": "ما هو نوع السائل الممنوع تمامًا لإجراء الغسيل الشرجي في مرض هيرشسبرونج، ولماذا؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "Warm normal saline, because it causes hypernatraemia",
+     "ar": "محلول ملحي دافئ، لأنه يسبب ارتفاع صوديوم الدم",
+     "explain_en": "Incorrect. Normal saline is the required fluid, not contraindicated.",
+     "explain_ar": "غير صحيح. المحلول الملحي هو السائل المطلوب وليس الممنوع."
+    },
+    {
+     "key": "B",
+     "en": "Tap water, because the obstructed colon absorbs it, leading to water intoxication and hyponatraemic fits",
+     "ar": "ماء الصنبور، لأن القولون المسدود يمتصه، مما يؤدي إلى تسمم الماء وتشنجات نقص صوديوم الدم",
+     "explain_en": "Correct. Tap water is absorbed by the obstructed colon and causes water intoxication and hyponatraemic fits.",
+     "explain_ar": "صحيح. ماء الصنبور يمتصه القولون المسدود ويسبب تسمم الماء وتشنجات نقص الصوديوم."
+    },
+    {
+     "key": "C",
+     "en": "Dextrose 5% in water, because it causes severe hyperglycemia",
+     "ar": "جلوكوز ٥٪ في الماء، لأنه يسبب ارتفاع سكر الدم الشديد",
+     "explain_en": "Incorrect. Tap water is specifically highlighted as dangerous due to hyponatraemia.",
+     "explain_ar": "غير صحيح. ماء الصنبور تم التركيز عليه بشكل خاص لخطورته بسبب نقص الصوديوم."
+    },
+    {
+     "key": "D",
+     "en": "Isotonic Ringer's lactate, because it precipitates in the bowel",
+     "ar": "رينجر لاكتات متساوي التوتر، لأنه يترسب في الأمعاء",
+     "explain_en": "Incorrect. Ringer's lactate does not precipitate or cause water intoxication like tap water.",
+     "explain_ar": "غير صحيح. رينجر لاكتات لا يترسب ولا يسبب تسمم الماء مثل ماء الصنبور."
+    }
+   ],
+   "correct": "B",
+   "slide": [
+    16
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q55",
+   "topic": "Rectal Washout",
+   "type": "fact",
+   "stem_en": "What is the correct temperature requirement for the normal saline used in rectal washouts?",
+   "stem_ar": "ما هي متطلبات درجة الحرارة الصحيحة للمحلول الملحي المستخدم في الغسيل الشرجي؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "Ice-cold (4°C)",
+     "ar": "بارد كالجليد (٤ درجات مئوية)",
+     "explain_en": "Incorrect. Cold fluid causes bowel spasm and hypothermia.",
+     "explain_ar": "غير صحيح. السوائل الباردة تسبب تشنج الأمعاء وهبوط حرارة الجسم."
+    },
+    {
+     "key": "B",
+     "en": "Warm normal saline at body temperature",
+     "ar": "محلول ملحي دافئ بدرجة حرارة الجسم",
+     "explain_en": "Correct. Saline must be warm at body temperature to prevent spasm and discomfort.",
+     "explain_ar": "صحيح. يجب أن يكون المحلول دافئًا بدرجة حرارة الجسم لمنع التشنج والانزعاج."
+    },
+    {
+     "key": "C",
+     "en": "Hot sterile water (50°C)",
+     "ar": "ماء معقم ساخن (٥٠ درجة مئوية)",
+     "explain_en": "Incorrect. Hot water will cause thermal burns to the bowel mucosa.",
+     "explain_ar": "غير صحيح. الماء الساخن سيسبب حروقًا حرارية لغشاء الأمعاء."
+    },
+    {
+     "key": "D",
+     "en": "Room temperature without checking",
+     "ar": "درجة حرارة الغرفة دون فحص",
+     "explain_en": "Incorrect. It must be specifically tested to be warm like body temperature.",
+     "explain_ar": "غير صحيح. يجب اختباره خصيصًا ليكون دافئًا كحرارة الجسم."
+    }
+   ],
+   "correct": "B",
+   "slide": [
+    16
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q56",
+   "topic": "Postoperative Nursing Care",
+   "type": "scenario",
+   "stem_en": "An infant is recovering in the ward 2 days after a pull-through procedure. The nurse notices fever, abdominal distension, and foul-smelling diarrhoea. What condition should the nurse suspect immediately?",
+   "stem_ar": "يتعافى رضيع في الجناح بعد يومين من إجراء عملية السحب. تلاحظ الممرضة حمى وانتفاخًا في البطن وإسهالًا كريه الرائحة. ما هي الحالة التي يجب أن تشك فيها الممرضة فورًا؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "Normal postoperative recovery",
+     "ar": "تعافي جراحي طبيعي",
+     "explain_en": "Incorrect. Fever, distension, and foul diarrhoea are not normal recovery signs.",
+     "explain_ar": "غير صحيح. الحمى والانتفاخ والإسهال الكريه ليست علامات تعافي طبيعي."
+    },
+    {
+     "key": "B",
+     "en": "Hirschsprung-associated enterocolitis (HAEC)",
+     "ar": "التهاب الأمعاء والقولون المرتبط بهيرشسبرونج",
+     "explain_en": "Correct. Fever, abdominal distension, and foul-smelling diarrhoea are classic red flags for enterocolitis, which can occur even postoperatively.",
+     "explain_ar": "صحيح. الحمى وانتفاخ البطن والإسهال كريه الرائحة هي علامات تحذيرية كلاسيكية لالتهاب الأمعاء والقولون."
+    },
+    {
+     "key": "C",
+     "en": "Simple lactose intolerance",
+     "ar": "عدم تحمل اللاكتوز البسيط",
+     "explain_en": "Incorrect. Lactose intolerance does not present with acute fever and severe abdominal distension.",
+     "explain_ar": "غير صحيح. عدم تحمل اللاكتوز لا يصحبه حمى حادة وانتفاخ شديد في البطن."
+    },
+    {
+     "key": "D",
+     "en": "Simple diaper dermatitis",
+     "ar": "تهيج الحفاض البسيط",
+     "explain_en": "Incorrect. Diaper dermatitis affects skin, not causing fever and distension.",
+     "explain_ar": "غير صحيح. التهاب الحفاض يؤثر على الجلد ولا يسبب حمى وانتفاخًا."
+    }
+   ],
+   "correct": "B",
+   "slide": [
+    18
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q57",
+   "topic": "Colostomy Care",
+   "type": "fact",
+   "stem_en": "What is the clinical appearance of a healthy stoma?",
+   "stem_ar": "ما هو المظهر السريري للفغرة السليمة؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "Dusky, purple, or black and flat",
+     "ar": "غامقة، بنفسجية، أو سوداء ومسطحة",
+     "explain_en": "Incorrect. Dusky or black indicates ischemia, which is an urgent red flag.",
+     "explain_ar": "غير صحيح. اللون الغامق أو الأسود يشير إلى نقص تروية وهو علامة خطيرة."
+    },
+    {
+     "key": "B",
+     "en": "Pink-red, moist, shiny, and slightly raised",
+     "ar": "وردية-حمراء، رطبة، لامعة، ومرتفعة قليلًا",
+     "explain_en": "Correct. A healthy stoma is pink-red, moist, shiny, and slightly raised.",
+     "explain_ar": "صحيح. الفغرة السليمة وردية-حمراء، رطبة، لامعة، ومرتفعة قليلًا."
+    },
+    {
+     "key": "C",
+     "en": "Dry, pale white, and retracted below skin level",
+     "ar": "جافة، باهتة بيضاء، ومنكمشة تحت مستوى الجلد",
+     "explain_en": "Incorrect. Pale, dry, or retracted stomas indicate poor perfusion or retraction problems.",
+     "explain_ar": "غير صحيح. الفغرة الباهتة أو الجافة أو المنكمشة تشير لمشاكل تروية أو انكماش."
+    },
+    {
+     "key": "D",
+     "en": "Prolapsed with necrotic patches",
+     "ar": "متدلية مع بقع نخرية",
+     "explain_en": "Incorrect. Prolapse and necrosis are urgent complications requiring reporting.",
+     "explain_ar": "غير صحيح. التدلي والتنقر هم مضاعفات طارئة تستدعي الإبلاغ."
+    }
+   ],
+   "correct": "B",
+   "slide": [
+    19
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q58",
+   "topic": "Parent Education",
+   "type": "fact",
+   "stem_en": "What are the four key danger signs that nurses must teach parents to watch for, requiring immediate presentation to the emergency department?",
+   "stem_ar": "ما هي علامات الخطر الأربع الرئيسية التي يجب على الممرضات تعليم الأهل مراقبتها والتي تتطلب التوجه الفوري إلى قسم الطوارئ؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "Fever, foul diarrhoea, swollen belly, vomiting",
+     "ar": "حمى، إسهال كريه، بطن منتفخة، قيء",
+     "explain_en": "Correct. Fever, foul diarrhoea, swollen belly, and vomiting are the four danger signs of enterocolitis that require immediate emergency evaluation.",
+     "explain_ar": "صحيح. الحمى والإسهال الكريه وانتفاخ البطن والقيء هي علامات الخطر الأربع التي تتطلب الطوارئ."
+    },
+    {
+     "key": "B",
+     "en": "Mild cough, runny nose, sneezing, mild rash",
+     "ar": "سعال خفيف، سيلان الأنف، عطس، طفح جلدي خفيف",
+     "explain_en": "Incorrect. These are upper respiratory signs, not Hirschsprung danger signs.",
+     "explain_ar": "غير صحيح. هذه علامات جهاز تنفسي علوي وليست علامات خطر هيرشسبرونج."
+    },
+    {
+     "key": "C",
+     "en": "Hair loss, pale nails, dry lips, cold fingers",
+     "ar": "تساقط الشعر، أظافر باهتة، شفاه جافة، أصابع باردة",
+     "explain_en": "Incorrect. These are not specific surgical red flags for this condition.",
+     "explain_ar": "غير صحيح. هذه ليست علامات جراحية تحذيرية محددة لهذه الحالة."
+    },
+    {
+     "key": "D",
+     "en": "Excessive smiling, increased sleeping, crying during feeds",
+     "ar": "ابتسام مفرط، نوم زائد، بكاء أثناء الرضاعة",
+     "explain_en": "Incorrect. These do not represent enterocolitis red flags.",
+     "explain_ar": "غير صحيح. هذه لا تمثل علامات خطر التهاب الأمعاء والقولون."
+    }
+   ],
+   "correct": "A",
+   "slide": [
+    20
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q59",
+   "topic": "Pathology",
+   "type": "fact",
+   "stem_en": "What is the primary pathological definition of intestinal obstruction during the neonatal period?",
+   "stem_ar": "ما هو التعريف المرضي الأساسي لانسداد الأمعاء خلال فترة حديثي الولادة؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "Arrest of the downward propulsion of intestinal contents, usually of congenital cause",
+     "ar": "توقف دفع محتويات الأمعاء إلى الأسفل، وغالبًا ما يكون السبب خلقيًّا",
+     "explain_en": "Obstruction is defined as the arrest of downward propulsion, and in neonates, it is typically congenital rather than acquired.",
+     "explain_ar": "يُعرّف الانسداد بأنه توقف الدفع نحو الأسفل، وغالبًا ما يكون خلقيًّا في حديثي الولادة وليس مكتسبًا."
+    },
+    {
+     "key": "B",
+     "en": "Acquired postoperative adhesions blocking the lumen completely",
+     "ar": "التصاقات ما بعد الجراحة المكتسبة التي تسد التجويف تمامًا",
+     "explain_en": "The lecture defines neonatal obstruction as usually congenital, not as postoperative adhesions.",
+     "explain_ar": "المحاضرة تُعرّف انسداد حديثي الولادة بأنه خلقي عادةً، وليس التصاقات بعد الجراحة."
+    },
+    {
+     "key": "C",
+     "en": "Transient functional ileus secondary to maternal medication",
+     "ar": "عِلُوص وظيفي مؤقت ثانوي لأدوية الأم",
+     "explain_en": "Maternal medication is not the primary definition or usual cause of mechanical neonatal intestinal obstruction.",
+     "explain_ar": "أدوية الأم ليست هي التعريف الأساسي أو السبب المعتاد لانسداد الأمعاء الميكانيكي لدى حديثي الولادة."
+    },
+    {
+     "key": "D",
+     "en": "Hypertrophy of the muscular layer causing rapid transit",
+     "ar": "تضخم الطبقة العضلية مما يسبب عبورًا سريعًا",
+     "explain_en": "Hypertrophy causes delayed transit and obstruction, not rapid transit.",
+     "explain_ar": "التضخم يسبب تأخر العبور والانسداد وليس عبورًا سريعًا."
+    }
+   ],
+   "correct": "A",
+   "slide": [
+    22
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q60",
+   "topic": "Clinical picture",
+   "type": "fact",
+   "stem_en": "Which of the following is considered a critical red flag sign in a newborn with suspected intestinal obstruction?",
+   "stem_ar": "أي مما يلي يُعد علامة حمراء حرجة عند مولود يُشتبه في إصابته بانسداد معوي؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "Passing frequent small stools",
+     "ar": "خروج براز صغير متكرر",
+     "explain_en": "Frequent small stools do not indicate absolute mechanical obstruction.",
+     "explain_ar": "البراز الصغير المتكرر لا يشير إلى انسداد ميكانيكي تام."
+    },
+    {
+     "key": "B",
+     "en": "Bilious vomiting",
+     "ar": "القيء الصفراوي",
+     "explain_en": "Bilious vomiting in a newborn is a surgical emergency and a critical red flag indicating distal-to-duodenum obstruction.",
+     "explain_ar": "القيء الصفراوي عند حديث الولادة هو طارئ جراحي وعلامة حمراء حرجة تشير إلى انسداد أسفل الاثني عشر."
+    },
+    {
+     "key": "C",
+     "en": "Normal physiological jaundice",
+     "ar": "اليرقان الفيزيولوجي الطبيعي",
+     "explain_en": "Physiological jaundice is common in newborns and unrelated to mechanical intestinal obstruction.",
+     "explain_ar": "اليرقان الفيزيولوجي شائع لدى حديثي الولادة ولا علاقة له بانسداد الأمعاء الميكانيكي."
+    },
+    {
+     "key": "D",
+     "en": "Regular breathing patterns",
+     "ar": "أنماط التنفس المنتظمة",
+     "explain_en": "Regular breathing is a normal finding, whereas respiratory distress from distension is the pathological concern.",
+     "explain_ar": "التنفس المنتظم هو أمر طبيعي، بينما الضائقة التنفسية الناتجة عن الانتفاخ هي المقلق مَرَضِيًّا."
+    }
+   ],
+   "correct": "B",
+   "slide": [
+    26
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q61",
+   "topic": "Clinical picture",
+   "type": "fact",
+   "stem_en": "How should a nurse correctly monitor abdominal distension in a neonate with suspected intestinal obstruction?",
+   "stem_ar": "كيف يجب على الممرضة مراقبة انتفاخ البطن بشكل صحيح لدى مولود يُشتبه في إصابته بانسداد معوي؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "Measure abdominal girth at the umbilicus every 4 hours and chart it",
+     "ar": "قياس محيط البطن عند السرة كل ٤ ساعات وتسجيله",
+     "explain_en": "Measuring abdominal girth at the same point (the umbilicus) every 4 hours provides accurate, comparable data to detect early worsening.",
+     "explain_ar": "قياس محيط البطن في نفس النقطة (السرة) كل ٤ ساعات يوفر بيانات دقيقة وقابلة للمقارنة للكشف المبكر عن التدهور."
+    },
+    {
+     "key": "B",
+     "en": "Inspect the abdomen visually by nursing shift changes only",
+     "ar": "فحص البطن بصريًّا عند تغير ورديات التمريض فقط",
+     "explain_en": "Visual inspection alone is subjective and insufficient; girth must be measured.",
+     "explain_ar": "الفحص البصري وحده غير موضوعي وغير كافٍ؛ يجب قياس المحيط."
+    },
+    {
+     "key": "C",
+     "en": "Palpate deeply every hour regardless of pain response",
+     "ar": "جس البطن بعمق كل ساعة بغض النظر عن الاستجابة للألم",
+     "explain_en": "Deep frequent palpation can cause perforation or undue pain in an obstructed newborn.",
+     "explain_ar": "الجس العميق المتكرر قد يسبب انثقابًا أو ألمًا غير مبرر لدى مولود مصاب بالانسداد."
+    },
+    {
+     "key": "D",
+     "en": "Measure girth at random abdominal locations once daily",
+     "ar": "قياس المحيط في مواقع عشوائية من البطن مرة واحدة يوميًّا",
+     "explain_en": "Random locations make comparison impossible and once daily is too infrequent.",
+     "explain_ar": "المواقع العشوائية تجعل المقارنة مستحيلة ومرة يوميًّا غير كافية."
+    }
+   ],
+   "correct": "A",
+   "slide": [
+    26
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q62",
+   "topic": "Investigations",
+   "type": "fact",
+   "stem_en": "What is the minimum number of air-fluid levels required on an erect abdominal X-ray to strongly support a diagnosis of mechanical intestinal obstruction?",
+   "stem_ar": "ما هو الحد الأدنى لعدد المستويات الهوائية-السائلة المطلوبة في أشعة البطن الواقفة لدعم تشخيص انسداد الأمعاء الميكانيكي بقوة؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "1 air-fluid level",
+     "ar": "مستوى هوائي-سائل واحد",
+     "explain_en": "The lecture specifies 3 or more air-fluid levels; one level is below that threshold.",
+     "explain_ar": "المحاضرة تحدد ٣ مستويات أو أكثر؛ مستوى واحد أقل من هذه العتبة."
+    },
+    {
+     "key": "B",
+     "en": "2 air-fluid levels",
+     "ar": "مستويان هوائيان-سائلان",
+     "explain_en": "Two levels are suggestive but 3 or more is the specified clinical threshold.",
+     "explain_ar": "مستويان يوحيان بالشيء لكن ٣ مستويات أو أكثر هي العتبة السريرية المحددة."
+    },
+    {
+     "key": "C",
+     "en": "3 or more air-fluid levels",
+     "ar": "٣ مستويات هوائية-سائلة أو أكثر",
+     "explain_en": "Multiple air-fluid levels (3 or more) on erect abdominal X-ray are a hallmark of intestinal obstruction.",
+     "explain_ar": "المستويات الهوائية-السائلة المتعددة (٣ أو أكثر) في أشعة البطن الواقفة هي علامة مميزة لانسداد الأمعاء."
+    },
+    {
+     "key": "D",
+     "en": "10 or more air-fluid levels",
+     "ar": "١٠ مستويات هوائية-سائلة أو أكثر",
+     "explain_en": "The lecture specifies 3 or more levels; 10 is far above the threshold.",
+     "explain_ar": "المحاضرة تحدد ٣ مستويات أو أكثر؛ ١٠ أعلى بكثير من العتبة."
+    }
+   ],
+   "correct": "C",
+   "slide": [
+    28
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q63",
+   "topic": "Nursing care",
+   "type": "fact",
+   "stem_en": "How should a nurse manage a neonate with abdominal distension and respiratory distress secondary to intestinal obstruction?",
+   "stem_ar": "كيف يجب على الممرضة التعامل مع مولود يعاني من انتفاخ في البطن وضائقة تنفسية ثانوية لانسداد الأمعاء؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "Place the baby flat on their back to maximize abdominal relaxation",
+     "ar": "وضع الطفل مستلقيًا على ظهره لتعظيم استرخاء البطن",
+     "explain_en": "Flat positioning worsens diaphragmatic splinting and increases aspiration risk.",
+     "explain_ar": "الوضع المستلقي يفاقم ضغط البطن على الحجاب الحاجز ويزيد خطر الشفط."
+    },
+    {
+     "key": "B",
+     "en": "Position head-up and monitor SpO2 and breathing continuously",
+     "ar": "رفع رأس الطفل ومراقبة تشبع الأكسجين والتنفس باستمرار",
+     "explain_en": "Positioning head-up reduces diaphragmatic splinting from abdominal distension, and monitoring SpO2 tracks respiratory status.",
+     "explain_ar": "رفع الرأس يخفف ضغط البطن على الحجاب الحاجز الناتج عن الانتفاخ، ومراقبة تشبع الأكسجين تتابع حالة التنفس."
+    },
+    {
+     "key": "C",
+     "en": "Administer high-dose oral bronchodilators immediately",
+     "ar": "إعطاء موسعات الشعب الهوائية الفموية بجرعات عالية فورًا",
+     "explain_en": "Bronchodilators do not address the mechanical diaphragmatic splinting caused by gut distension.",
+     "explain_ar": "موسعات الشعب لا تعالج ضغط البطن الميكانيكي على الحجاب الحاجز الناتج عن انتفاخ الأمعاء."
+    },
+    {
+     "key": "D",
+     "en": "Apply firm manual abdominal compression to relieve trapped gas",
+     "ar": "تطبيق ضغط بطني يدوي قوي لتخفيف الغازات المحبوسة",
+     "explain_en": "The lecture prescribes head-up positioning and monitoring, not manual abdominal compression.",
+     "explain_ar": "المحاضرة توصي برفع الرأس والمراقبة، وليس بالضغط اليدوي على البطن."
+    }
+   ],
+   "correct": "B",
+   "slide": [
+    29
+   ],
+   "confidence_note": null
+  },
+  {
+   "id": "q64",
+   "topic": "Case for discussion",
+   "type": "scenario",
+   "stem_en": "Baby Y is a 3-day-old term boy who has not passed meconium, has progressive abdominal distension, green vomiting, and a tight rectum on PR examination that gushed gas and stool upon withdrawal. What classic sign was demonstrated?",
+   "stem_ar": "الطفل Y هو ذكر مولود مكتمل النمو عمره ٣ أيام، لم يخرج العقي، وله انتفاخ بطن متقدم، وقيء أخضر، ومستقيم ضيق عند الفحص الشرجي تدفق منه الغاز والبراز عند السحب. ما هي العلامة الكلاسيكية التي تم إثباتها؟",
+   "options": [
+    {
+     "key": "A",
+     "en": "The blast sign",
+     "ar": "علامة الانفجار (blast sign)",
+     "explain_en": "A tight rectum followed by a gush of gas and stool upon finger withdrawal is the classic blast sign of Hirschsprung's disease.",
+     "explain_ar": "المستقيم الضيق المتبوع بتدفق مفاجئ للغاز والبراز عند سحب الإصبع هو علامة الانفجار الكلاسيكية لمرض هيرشسبرونج."
+    },
+    {
+     "key": "B",
+     "en": "The double bubble sign",
+     "ar": "علامة الفقاعة المزدوجة",
+     "explain_en": "The double bubble sign is a radiological finding of duodenal atresia, not a PR exam finding.",
+     "explain_ar": "علامة الفقاعة المزدوجة هي نتيجة شعاعية لرتق الاثني عشر وليست نتيجة فحص شرجي."
+    },
+    {
+     "key": "C",
+     "en": "Target sign of intussusception",
+     "ar": "علامة الهدف للانغماس المعوي",
+     "explain_en": "The lecture names no target sign for this presentation; the blast sign is the PR finding.",
+     "explain_ar": "المحاضرة لا تذكر علامة هدف لهذا العرض؛ علامة الانفجار هي نتيجة الفحص الشرجي."
+    },
+    {
+     "key": "D",
+     "en": "Olive sign of pyloric stenosis",
+     "ar": "علامة الزيتونة لتضيق البواب",
+     "explain_en": "The lecture names no olive sign for this presentation; the blast sign is the PR finding.",
+     "explain_ar": "المحاضرة لا تذكر علامة زيتونة لهذا العرض؛ علامة الانفجار هي نتيجة الفحص الشرجي."
+    }
+   ],
+   "correct": "A",
+   "slide": [
+    30
+   ],
+   "confidence_note": null
   }
  ],
  "version": 1
@@ -5554,10 +6364,10 @@ gs.addEventListener('input',function(){
 try{initSearch();}catch(err){HSD.logError('init-search',err);HSD.showBanner('البحث ما اشتغلش، بس الملخص كامل تحت. (Search failed to start; the summary is complete below.)');}
 
 /* ---------- quiz engine (phase 2) ----------
-   Three modes over the 45-question bank in #data-quiz (the bank is
+   Three modes over the 64-question bank in #data-quiz (the bank is
    the single source of questions; per-option explanations come
    from the bank data, never generated at runtime):
-     learn — all 45, immediate per-option explanation
+     learn — all 64, immediate per-option explanation
      exam  — chosen count, optional timestamp timer, explanations
              only after submit
      weak  — questions last answered wrong + weak flashcards,
@@ -6844,7 +7654,7 @@ function recordFailure(reason){
   try{HSD.logError('init-3d',new Error(reason));}catch(e){}
   try{
     window.localStorage.setItem(LAST_ERROR_KEY,JSON.stringify({
-      reason:reason,at:new Date().toISOString(),build:'v6.4'}));
+      reason:reason,at:new Date().toISOString(),build:'v6.5'}));
   }catch(e){/* storage unavailable: the fallback still shows */}
   publish();
 }
@@ -6853,19 +7663,25 @@ function showFallback(reason){
   stageEl.removeAttribute('aria-busy');
   var d=setState('<span>الموديل ثلاثي الأبعاد ما اتحمّلش — الملخص كامل تحت من غيره.<br>The 3D model could not load — the summary below is complete without it.</span>');
   if(d){
-    var r=document.createElement('span');
-    r.className='gl-reason';
-    r.setAttribute('dir','ltr');r.setAttribute('lang','en');
-    r.style.cssText='font-size:14px;font-weight:600;opacity:.85;'+
-      'max-width:100%;overflow-wrap:anywhere';
-    /* textContent only: the reason is reportable from the
-       phone, never interpreted as markup */
-    r.textContent='Technical reason — السبب التقني: '+reason;
-    d.appendChild(r);
     var b=document.createElement('button');
     b.type='button';b.textContent='حاول تاني — Retry';
     b.addEventListener('click',function(){load();});
     d.appendChild(b);
+    /* the technical reason sits UNDER the Retry button on its
+       own line, bright and large enough to read off the phone
+       screen at a glance (v6.5: it was easy to miss) */
+    var r=document.createElement('span');
+    r.className='gl-reason';
+    r.setAttribute('dir','ltr');r.setAttribute('lang','en');
+    r.style.cssText='display:block;margin:20px auto 0;'+
+      'padding:10px 16px;background:rgba(255,255,255,.14);'+
+      'border:1px solid rgba(255,255,255,.55);border-radius:12px;'+
+      'color:#ffffff;font-size:17px;font-weight:800;opacity:1;'+
+      'line-height:1.6;max-width:100%;overflow-wrap:anywhere';
+    /* textContent only: the reason is reportable from the
+       phone, never interpreted as markup */
+    r.textContent='Technical reason — السبب التقني: '+reason;
+    d.appendChild(r);
   }
   publish();
 }
