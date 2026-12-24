@@ -1,0 +1,107 @@
+name: Validate published interactives
+
+# Adapted from the private repo's validate.yml for the PUBLIC repo
+# ha754272-afk/pediatric-nursing-interactives.
+#
+# What changed vs the private copy, and why:
+# - Trigger paths: the public repo has no lectures/** and no
+#   scripts/validate_quiz_banks.py (its whole tree is README.md, the two
+#   single-file interactive HTMLs, and index.html). Triggers are the HTML
+#   files themselves plus this workflow file.
+# - The check itself: the private validator cannot run here — it lives in
+#   the private repo and validates quiz-bank JSONs. Instead this workflow
+#   validates the PUBLISHED ARTIFACTS directly, with stdlib-only Python:
+#   each interactive HTML must carry a footer build string ("Build vX.Y"),
+#   its embedded quiz ids must form one contiguous set q01..qNN, and its
+#   embedded flashcard ids must be exactly fc01..fc28. The hub index.html
+#   must link both interactive files, and every linked file must exist.
+#   That catches the exact failure the Dec 2026 lap found repeatedly: a
+#   pushed page serving the wrong version / wrong question count.
+# - No checkout of the private repo, no secrets, no network calls, no
+#   pip installs: runs on ubuntu-latest with the system Python 3 only.
+# - Expected counts are NOT hardcoded here: the next version bump changes
+#   the question count legitimately, and a hardcoded number would fail
+#   the push that ships it. Contiguity + the 28-card rule are the stable
+#   invariants; the live footer/count check against the published Pages
+#   URLs stays in the link checker (check_links.py, expect_build /
+#   expect_questions / expect_cards in links.json).
+#
+# Install: place this file at .github/workflows/validate.yml in the public
+# repo (push via the browser as Hamada — the GitHub MCP write path 403s on
+# non-empty repos). No other repo change is needed.
+
+on:
+  push:
+    branches: [main]
+    paths:
+      - "*.html"
+      - ".github/workflows/validate.yml"
+  pull_request:
+    paths:
+      - "*.html"
+      - ".github/workflows/validate.yml"
+  workflow_dispatch:
+
+jobs:
+  validate:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Validate published interactives
+        run: |
+          python3 - <<'EOF'
+          import re, sys
+          from pathlib import Path
+
+          failures = []
+
+          def check_interactive(path):
+              body = path.read_text(encoding="utf-8", errors="replace")
+              build = re.findall(r"Build v[0-9.]+[^<\n]{0,60}", body)
+              if not build:
+                  failures.append(f"{path}: no footer build string (expected 'Build vX.Y ...')")
+              else:
+                  print(f"{path}: footer {build[0]!r}")
+              q_ids = sorted({int(n) for n in re.findall(r'"id"\s*:\s*"q(\d+)"', body)})
+              if not q_ids:
+                  failures.append(f"{path}: no embedded quiz ids found")
+              elif q_ids != list(range(1, len(q_ids) + 1)):
+                  failures.append(f"{path}: quiz ids not contiguous 1..N: {q_ids[:5]}...{q_ids[-3:]} (n={len(q_ids)})")
+              else:
+                  print(f"{path}: {len(q_ids)} quiz questions, ids contiguous q01..q{len(q_ids):02d}")
+              fc_ids = sorted({int(n) for n in re.findall(r'"id"\s*:\s*"fc(\d+)"', body)})
+              if fc_ids != list(range(1, 29)):
+                  failures.append(f"{path}: flashcard ids are not exactly fc01..fc28 (found {len(fc_ids)})")
+              else:
+                  print(f"{path}: 28 flashcards, ids contiguous fc01..fc28")
+
+          for name in ("hirschsprung-s-interactive-summary.html",
+                       "cleft-lip-palate-interactive-summary.html"):
+              p = Path(name)
+              if not p.exists():
+                  failures.append(f"{name}: file missing from repo")
+                  continue
+              check_interactive(p)
+
+          hub = Path("index.html")
+          if not hub.exists():
+              failures.append("index.html: hub page missing from repo")
+          else:
+              hub_body = hub.read_text(encoding="utf-8", errors="replace")
+              for target in ("hirschsprung-s-interactive-summary.html",
+                             "cleft-lip-palate-interactive-summary.html"):
+                  if target not in hub_body:
+                      failures.append(f"index.html: hub does not link {target}")
+                  elif not Path(target).exists():
+                      failures.append(f"index.html: links {target} but the file is missing")
+
+          if failures:
+              print("FAILURES:")
+              for f in failures:
+                  print(" -", f)
+              sys.exit(1)
+          print("OK: both interactives + hub links valid")
+          EOF
